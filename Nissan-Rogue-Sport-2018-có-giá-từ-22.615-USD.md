@@ -1,0 +1,1 @@
+Nissan vừa công bố chi tiết giá bán dành cho mẫu Rogue Sport 2018 với mức khởi điểm từ 22.615 USD tại thị trường Mỹ.
